@@ -1,0 +1,67 @@
+[versions]
+# build.gradle properties
+compileSdkVersion = "35"
+minSdkVersion = "26"
+versionCode = "100000000"
+versionName = "1.0.0"
+
+# plugins version
+p_agp_ver = "8.12.3"
+p_kotlin_ver = "2.2.20"
+
+# libraries version
+
+l_okhttp3_ver = "4.12.0"
+l_retrofit_ver = "3.0.0"
+l_fastjson_ver = "2.0.58"
+l_firebaseCrashlyticsBuildtools_ver = "3.0.6"
+l_eventbus_ver = "3.3.1"
+
+l_kotlinxCoroutinesCore_ver = "1.10.2"
+l_coreKtx_ver = "1.17.0"
+l_startupRuntime_ver = "1.2.0"
+l_lifecycleExtensions_ver = "2.2.0"
+l_lifecycle_ver = "2.9.4"
+l_appcompat_ver = "1.7.1"
+l_material_ver = "1.13.0"
+l_junit_ver = "4.13.2"
+l_ext_junit_ver = "1.3.0"
+l_espresso_core_ver = "3.7.0"
+runner = "1.0.2"
+espressoCore = "3.0.2"
+
+
+[libraries]
+okhttp4 = { group = "com.squareup.okhttp3", name = "okhttp", version.ref = "l_okhttp3_ver" }
+retrofit = { group = "com.squareup.retrofit2", name = "retrofit", version.ref = "l_retrofit_ver" }
+converter-scalars = { group = "com.squareup.retrofit2", name = "converter-scalars", version.ref = "l_retrofit_ver" }
+converter-gson = { group = "com.squareup.retrofit2", name = "converter-gson", version.ref = "l_retrofit_ver" }
+
+fastjson = { group = "com.alibaba", name = "fastjson", version.ref = "l_fastjson_ver" }
+
+firebase-crashlytics-buildtools = { group = "com.google.firebase", name = "firebase-crashlytics-buildtools", version.ref = "l_firebaseCrashlyticsBuildtools_ver" }
+
+eventbus = { group = "org.greenrobot", name = "eventbus", version.ref = "l_eventbus_ver" }
+
+coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "l_kotlinxCoroutinesCore_ver" }
+coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "l_kotlinxCoroutinesCore_ver" }
+core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "l_coreKtx_ver" }
+startup-runtime = { module = "androidx.startup:startup-runtime", version.ref = "l_startupRuntime_ver" }
+lifecycle-extensions = { module = "androidx.lifecycle:lifecycle-extensions", version.ref = "l_lifecycleExtensions_ver" }
+lifecycle-runtime = { module = "androidx.lifecycle:lifecycle-runtime", version.ref = "l_lifecycle_ver" }
+lifecycle-service = { module = "androidx.lifecycle:lifecycle-service", version.ref = "l_lifecycle_ver" }
+lifecycle-process = { module = "androidx.lifecycle:lifecycle-process", version.ref = "l_lifecycle_ver" }
+appcompat = { module = "androidx.appcompat:appcompat", version.ref = "l_appcompat_ver" }
+material = { module = "com.google.android.material:material", version.ref = "l_material_ver" }
+junit = { module = "junit:junit", version.ref = "l_junit_ver" }
+ext-junit = { module = "androidx.test.ext:junit", version.ref = "l_ext_junit_ver" }
+espresso-core = { module = "androidx.test.espresso:espresso-core", version.ref = "l_espresso_core_ver" }
+runner = { group = "com.android.support.test", name = "runner", version.ref = "runner" }
+android-espresso-core = { group = "com.android.support.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+
+
+[plugins]
+android-library = { id = "com.android.library", version.ref = "p_agp_ver" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "p_kotlin_ver" }
+maven-publish = { id = "maven-publish"}
+
